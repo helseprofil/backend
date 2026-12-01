@@ -7,7 +7,9 @@ profileyear: 2027
 geoyear: 2026
 publication.dir: "STATBANK_2027"
 
+
 # databaser
+root: "O:/Prosjekt/FHP/PRODUKSJON"
 db_khelsa: "STYRING/KHELSA_backend/KHELSA_BE.accdb"
 db_geo: "STYRING/raw-khelse/geo-koder.accdb"
 
