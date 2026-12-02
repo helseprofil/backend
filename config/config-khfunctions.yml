@@ -71,17 +71,8 @@ localread_patterns:
   - UNGDATA
   
 # standardkolonner for ungdata
-ungdata_default:
-  - år
-  - tidspunkt
-  - kommune
-  - nsøs3
-  - kjønn
-  - klasse
-  - bydel_oslo
-  - bydel_bergen
-  - bydel_trondheim
-  - bydel_stavanger
+ungdata_default: [år, tidspunkt, kommune, nsøs3, kjønn, klasse, vekt2020,
+bydel_oslo, bydel_bergen, bydel_trondheim, bydel_stavanger]
   
 # testing
 test.db: "STYRING/test/KHELSAtest.mdb"
