@@ -1,5 +1,5 @@
 # =============================================================================
-# WUALCONTROL-KONFIGURASJON
+# QUALCONTROL-KONFIGURASJON
 #
 # Konfigurasjon som gjelder spesifikt for qualcontrol, og som ikke
 # brukes i andre deler av produksjonssystemet
@@ -7,8 +7,10 @@
 # Overskriver options fra config-globals dersom de har samme navn
 # =============================================================================
 
+# gjeldende befolkningsfil for vekting
+popfile: "BEFOLK_GK_2026-09-28-14-22.parquet"
 
-# kolonner som skal omdøpes
+# kolonner som skal omdøpes ved innlesing
 rename:
   "antall": TELLER
   "Crude": RATE
