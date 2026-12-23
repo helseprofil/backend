@@ -87,8 +87,8 @@ paths:
   snuttdir: "BIN/Z_Statasnutter"
     
   qc:
-    output: "VALIDERING/QualControl"
-      friskvik: "FRISKVIKSJEKK"
+    root: "VALIDERING/QualControl"
+    friskvik: "FRISKVIKSJEKK"
 
   database:
     khelsa: "STYRING/KHELSA_backend/KHELSA_BE.accdb"
