@@ -88,6 +88,7 @@ paths:
     
   qc:
     output: "VALIDERING/QualControl"
+      friskvik: "FRISKVIKSJEKK"
 
   database:
     khelsa: "STYRING/KHELSA_backend/KHELSA_BE.accdb"

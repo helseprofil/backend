@@ -21,9 +21,53 @@ rename:
   "FLx": MEIS
   "Utdanningsnivå": UTDANN
   
-# default fildumper fra readfiles
+# default fildumper fra readfiles - må endres til compare og nykube_flagget for neste versjon av qualcontrol
 dumps: [comparecube, newcube_flag]
 
+# Ved aggregering av dimensjoner med flere nivåer, bruk dette nivået som "total"/foretrukket nivå å undersøke
+dim.tab.pri:
+  BARNEHAGE_KVALITET:
+    BH_NORM: "BEM_PED"
+  DAAR_1: 
+    AARSAK: "ALLE_DODSAARSAKER"
+  DAAR_10: 
+    AARSAK: "ALLE_DODSAARSAKER"
+  EIERSTATUS:
+    STATUS: "eier"
+  FORSVARET_OVERVEKT_1:
+    KMI_KAT: "overvektogfedme"
+  FORSVARET_OVERVEKT_5:
+    KMI_KAT: "overvektogfedme"
+  KPR_1:
+    KODEGRUPPE: "P01_P29ogP70_P99" # Psykiske plager
+  KPR_3:
+    KODEGRUPPE: "P01_P29ogP70_P99" # Psykiske plager
+  KREFT_1:
+    ICD: "C00_96D32_33D45_47" # alle krefttyper
+  KREFT_10:
+    ICD: "C00_96D32_33D45_47" # alle krefttyper
+  NPR_1:
+    KODEGRUPPE: "I00_I99" # hjerte- og kar
+  NPR_3: 
+    KODEGRUPPE: "I00_I99" # hjerte- og kar
+  TRANGBODDHET_INNVKAT:
+    BODD: "trangt"
+  TRANGBODDHET_UTDANN:
+    BODD: "trangt"
+  VEDVARENDE_LAVINNTEKT_INNVKAT:
+    MAAL: "ant_eu60"
+  VEDVARENDE_LAVINNTEKT_KOMMUNEGRENSE_INNVKAT:
+    MAAL: "ant_eu60"
+  ENERGIDRIKK_UNGDATA:
+    FREKVENS: "energidrikk_ukentlig"
+  ENERGIDRIKK_UNGDATA_VGO:
+    FREKVENS: "energidrikk_ukentlig"
+  FRUKT_GRONT_UNGDATA:
+    MATVAREGRUPPE: "fruktoggront"
+  FRUKT_GRONT_UNGDATA_VGO:
+    MATVAREGRUPPE: "fruktoggront"
+    
+    
 # DEVELOP parameters
 skipslowtest: TRUE
 
